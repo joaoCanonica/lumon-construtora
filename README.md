@@ -53,3 +53,11 @@ Esses testes não equivalem a testar fisicamente todos os modelos de celular ou 
 A planta 3D é ilustrativa e sem escala, baseada no material fornecido. Não substitui projeto arquitetônico ou memorial descritivo. O WhatsApp preserva o link da bio fornecido: https://wa.me/554988194537. O mapa usa Rua Ari Waltrick da Silva, 277, Universitário, Lages/SC; o escritório é mostrado separadamente no rodapé.
 
 Os materiais visuais pertencem aos respectivos titulares. O envio do pacote não transfere direitos sobre marcas ou imagens.
+
+## Atualização estratégica — 30/11/2026
+
+- Nova seção **Condições** (`#condicoes`): a partir de R$ 334.000,00 com vaga de garagem, financiamento facilitado (MCMV conforme enquadramento), studios, 1 e 2 dormitórios, 30 a 70 m², proximidades.
+- Nova seção **Obra** (`#obra`): material “Do projeto à realidade” e dois vídeos (visita à obra e apresentação de investimento) em `public/images/saphira-tour-obra.mp4` e `saphira-investimento.mp4`, carregados só ao tocar (`preload="none"`).
+- Nova seção **Quero conhecer** (`#interesse`): formulário que monta uma mensagem no WhatsApp, com consentimento LGPD. Nenhum dado é armazenado pelo site.
+- Selo de preço no topo, CTA fixo após rolar e “Política da Qualidade” da Lumon.
+- LGPD: aviso de cookies; mapas do Google carregam só com consentimento; página `/privacidade` (Privacidade, Cookies, Termos de Uso e Informações sobre os empreendimentos).
